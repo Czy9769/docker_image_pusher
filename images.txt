@@ -4,4 +4,4 @@ nginx
 #xhofe/alist:latest
 #支持指定架构
 # --platform=linux/arm64 apache/rocketmq:5.3.4
-jenkins/jenkins:2.303.1
+jenkins/jenkins:2.595-1
